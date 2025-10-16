@@ -12,7 +12,7 @@ export default function Home() {
         <p className="text-2xl text-center sm:text-left max-w-[600px]">
           I am currently planning a Dungeons & Dragons 5th edition campaign with the intent to start sometime around
           early November 2025 (depending on interest and scheduling).
-          See the <a className="font-bold text-cyan-700" href="/dnd">DnD Campaign</a> page for more details.
+          See the <a className="font-bold text-cyan-600" href="/dnd">DnD Campaign</a> page for more details.
         </p>
       </div>
       {/* <footer className="row-start-3 flex gap-[24px] flex-wrap items-left justify-start">
